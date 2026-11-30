@@ -73,6 +73,216 @@
   ],
   "redirects": [
     {
+      "source": "/blog/dog-nail-trim-falmouth-ma",
+      "destination": "/dog-nail-trim-falmouth",
+      "permanent": true
+    },
+    {
+      "source": "/blog/dog-nail-trim-falmouth-ma/",
+      "destination": "/dog-nail-trim-falmouth",
+      "permanent": true
+    },
+    {
+      "source": "/blog/best-dog-groomer-falmouth-ma",
+      "destination": "/dog-grooming-falmouth-ma",
+      "permanent": true
+    },
+    {
+      "source": "/blog/best-dog-groomer-falmouth-ma/",
+      "destination": "/dog-grooming-falmouth-ma",
+      "permanent": true
+    },
+    {
+      "source": "/blog/dog-grooming-woods-hole-ma",
+      "destination": "/dog-grooming-falmouth-ma",
+      "permanent": true
+    },
+    {
+      "source": "/blog/dog-grooming-woods-hole-ma/",
+      "destination": "/dog-grooming-falmouth-ma",
+      "permanent": true
+    },
+    {
+      "source": "/blog/goldendoodle-grooming-guide",
+      "destination": "/goldendoodle-grooming",
+      "permanent": true
+    },
+    {
+      "source": "/blog/goldendoodle-grooming-guide/",
+      "destination": "/goldendoodle-grooming",
+      "permanent": true
+    },
+    {
+      "source": "/blog/anxious-dog-grooming-tips",
+      "destination": "/gentle-dog-grooming",
+      "permanent": true
+    },
+    {
+      "source": "/blog/anxious-dog-grooming-tips/",
+      "destination": "/gentle-dog-grooming",
+      "permanent": true
+    },
+    {
+      "source": "/blog/de-shedding-treatment-dogs",
+      "destination": "/dog-deshedding-treatment",
+      "permanent": true
+    },
+    {
+      "source": "/blog/de-shedding-treatment-dogs/",
+      "destination": "/dog-deshedding-treatment",
+      "permanent": true
+    },
+    {
+      "source": "/blog/dog-spa-treatment-cape-cod",
+      "destination": "/dog-spa-falmouth-ma",
+      "permanent": true
+    },
+    {
+      "source": "/blog/dog-spa-treatment-cape-cod/",
+      "destination": "/dog-spa-falmouth-ma",
+      "permanent": true
+    },
+    {
+      "source": "/blog/large-breed-dog-grooming",
+      "destination": "/large-dog-grooming",
+      "permanent": true
+    },
+    {
+      "source": "/blog/large-breed-dog-grooming/",
+      "destination": "/large-dog-grooming",
+      "permanent": true
+    },
+    {
+      "source": "/blog/august-dog-grooming-tips-cape-cod",
+      "destination": "/blog/summer-dog-grooming-cape-cod",
+      "permanent": true
+    },
+    {
+      "source": "/blog/august-dog-grooming-tips-cape-cod/",
+      "destination": "/blog/summer-dog-grooming-cape-cod",
+      "permanent": true
+    },
+    {
+      "source": "/blog/back-to-school-dog-grooming",
+      "destination": "/blog/summer-dog-grooming-cape-cod",
+      "permanent": true
+    },
+    {
+      "source": "/blog/back-to-school-dog-grooming/",
+      "destination": "/blog/summer-dog-grooming-cape-cod",
+      "permanent": true
+    },
+    {
+      "source": "/blog/labor-day-dog-grooming-cape-cod",
+      "destination": "/blog/summer-dog-grooming-cape-cod",
+      "permanent": true
+    },
+    {
+      "source": "/blog/labor-day-dog-grooming-cape-cod/",
+      "destination": "/blog/summer-dog-grooming-cape-cod",
+      "permanent": true
+    },
+    {
+      "source": "/blog/after-beach-dog-grooming-cape-cod",
+      "destination": "/blog/summer-dog-grooming-cape-cod",
+      "permanent": true
+    },
+    {
+      "source": "/blog/after-beach-dog-grooming-cape-cod/",
+      "destination": "/blog/summer-dog-grooming-cape-cod",
+      "permanent": true
+    },
+    {
+      "source": "/blog/fall-dog-grooming-cape-cod",
+      "destination": "/blog/winter-dog-grooming-cape-cod",
+      "permanent": true
+    },
+    {
+      "source": "/blog/fall-dog-grooming-cape-cod/",
+      "destination": "/blog/winter-dog-grooming-cape-cod",
+      "permanent": true
+    },
+    {
+      "source": "/blog/thanksgiving-dog-grooming-falmouth-ma",
+      "destination": "/blog/winter-dog-grooming-cape-cod",
+      "permanent": true
+    },
+    {
+      "source": "/blog/thanksgiving-dog-grooming-falmouth-ma/",
+      "destination": "/blog/winter-dog-grooming-cape-cod",
+      "permanent": true
+    },
+    {
+      "source": "/blog/christmas-dog-grooming-falmouth-ma",
+      "destination": "/blog/winter-dog-grooming-cape-cod",
+      "permanent": true
+    },
+    {
+      "source": "/blog/christmas-dog-grooming-falmouth-ma/",
+      "destination": "/blog/winter-dog-grooming-cape-cod",
+      "permanent": true
+    },
+    {
+      "source": "/blog/what-to-bring-dog-grooming-appointment",
+      "destination": "/blog/how-to-prepare-dog-for-grooming",
+      "permanent": true
+    },
+    {
+      "source": "/blog/what-to-bring-dog-grooming-appointment/",
+      "destination": "/blog/how-to-prepare-dog-for-grooming",
+      "permanent": true
+    },
+    {
+      "source": "/blog/matted-dog-fur-falmouth-ma",
+      "destination": "/blog/dog-coat-maintenance-between-grooms",
+      "permanent": true
+    },
+    {
+      "source": "/blog/matted-dog-fur-falmouth-ma/",
+      "destination": "/blog/dog-coat-maintenance-between-grooms",
+      "permanent": true
+    },
+    {
+      "source": "/blog/dog-grooming-cotuit-osterville-ma",
+      "destination": "/dog-grooming-falmouth-ma",
+      "permanent": true
+    },
+    {
+      "source": "/blog/dog-grooming-cotuit-osterville-ma/",
+      "destination": "/dog-grooming-falmouth-ma",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pet-grooming-sandwich-barnstable-ma",
+      "destination": "/dog-grooming-falmouth-ma",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pet-grooming-sandwich-barnstable-ma/",
+      "destination": "/dog-grooming-falmouth-ma",
+      "permanent": true
+    },
+    {
+      "source": "/event",
+      "destination": "/blog/national-dog-day-2026-super-pet",
+      "permanent": true
+    },
+    {
+      "source": "/event/",
+      "destination": "/blog/national-dog-day-2026-super-pet",
+      "permanent": true
+    },
+    {
+      "source": "/national-dog-day",
+      "destination": "/blog/national-dog-day-2026-super-pet",
+      "permanent": true
+    },
+    {
+      "source": "/national-dog-day/",
+      "destination": "/blog/national-dog-day-2026-super-pet",
+      "permanent": true
+    },
+    {
       "source": "/cat-grooming-falmouth-ma",
       "destination": "/services",
       "permanent": true
@@ -253,14 +463,6 @@
     {
       "source": "/blog/:slug",
       "destination": "/blog/:slug.html"
-    },
-    {
-      "source": "/event",
-      "destination": "/event.html"
-    },
-    {
-      "source": "/national-dog-day",
-      "destination": "/event.html"
     },
     {
       "source": "/dog-grooming-falmouth-ma",

@@ -232,4 +232,46 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+
+  <url>
+    <loc>https://www.superpethome.com/blog/how-much-to-tip-dog-groomer</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.superpethome.com/how-much-to-tip-dog-groomer-east-falmouth-1.jpg</image:loc>
+      <image:title>The Super Pet Grooming team in navy shirts posing with a white and tan dog on a stool</image:title>
+      <image:caption>The Super Pet Grooming team.</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.superpethome.com/blog/what-does-a-puppy-cut-include</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.superpethome.com/what-does-a-puppy-cut-include-east-falmouth-1.jpg</image:loc>
+      <image:title>Cream doodle with a short, even all-over trim and a purple bow standing on the grooming table</image:title>
+      <image:caption>A short, even trim all over, the look most people picture when they ask for a puppy cut.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.superpethome.com/what-does-a-puppy-cut-include-east-falmouth-2.jpg</image:loc>
+      <image:title>Shaggy apricot doodle with a long, curly coat sitting on the grooming table at Super Pet Grooming</image:title>
+      <image:caption>A long, shaggy coat like this one can be cut many ways, which is why a reference photo helps.</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.superpethome.com/blog/what-does-dog-grooming-include</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.superpethome.com/dog-grooming-east-falmouth-1-jpg.jpg</image:loc>
+      <image:title>Freshly groomed cream cockapoo standing on the grooming table at Super Pet Grooming in East Falmouth</image:title>
+      <image:caption>A full groom wrapped up at Super Pet Grooming in East Falmouth, MA.</image:caption>
+    </image:image>
+  </url>
+
 </urlset>

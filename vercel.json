@@ -84,22 +84,22 @@
     },
     {
       "source": "/blog/best-dog-groomer-falmouth-ma",
-      "destination": "/dog-grooming-falmouth-ma",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/blog/best-dog-groomer-falmouth-ma/",
-      "destination": "/dog-grooming-falmouth-ma",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/blog/dog-grooming-woods-hole-ma",
-      "destination": "/dog-grooming-falmouth-ma",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/blog/dog-grooming-woods-hole-ma/",
-      "destination": "/dog-grooming-falmouth-ma",
+      "destination": "/",
       "permanent": true
     },
     {
@@ -243,23 +243,33 @@
       "permanent": true
     },
     {
+      "source": "/blog/full-groom-vs-bath-only",
+      "destination": "/blog/what-does-dog-grooming-include",
+      "permanent": true
+    },
+    {
+      "source": "/blog/full-groom-vs-bath-only/",
+      "destination": "/blog/what-does-dog-grooming-include",
+      "permanent": true
+    },
+    {
       "source": "/blog/dog-grooming-cotuit-osterville-ma",
-      "destination": "/dog-grooming-falmouth-ma",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/blog/dog-grooming-cotuit-osterville-ma/",
-      "destination": "/dog-grooming-falmouth-ma",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/blog/pet-grooming-sandwich-barnstable-ma",
-      "destination": "/dog-grooming-falmouth-ma",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/blog/pet-grooming-sandwich-barnstable-ma/",
-      "destination": "/dog-grooming-falmouth-ma",
+      "destination": "/",
       "permanent": true
     },
     {

@@ -73,6 +73,12 @@
   ],
   "redirects": [
     {
+      "source": "/:path((?!api/).*)",
+      "has": [{ "type": "host", "value": "superpet-seven.vercel.app" }],
+      "destination": "https://www.superpethome.com/:path",
+      "permanent": true
+    },
+    {
       "source": "/blog/dog-nail-trim-falmouth-ma",
       "destination": "/dog-nail-trim-falmouth",
       "permanent": true

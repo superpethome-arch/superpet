@@ -316,4 +316,40 @@
     </image:image>
   </url>
 
+  <url>
+    <loc>https://www.superpethome.com/blog/dog-nail-clipping</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.superpethome.com/dog-nail-clipping-east-falmouth-1-jpg.jpg</image:loc>
+      <image:title>Red doodle with a fluffy coat and tidy paws sitting under the Super Pet neon sign</image:title>
+      <image:caption>Groomed and ready to go home at Super Pet Grooming in East Falmouth, MA.</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.superpethome.com/blog/large-dog-grooming-cost</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.superpethome.com/large-dog-grooming-east-falmouth-1-jpg.jpg</image:loc>
+      <image:title>Groomer hugging a Bernese mountain dog on the lounge couch at Super Pet Grooming</image:title>
+      <image:caption>A big, happy Bernese mountain dog with our groomer at Super Pet Grooming in East Falmouth, MA.</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.superpethome.com/blog/dog-grooming-for-fleas</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.superpethome.com/dog-grooming-east-falmouth-pomeranian-1-jpg.jpg</image:loc>
+      <image:title>Fluffy Pomeranian in a blue bandana sitting under the Super Pet neon sign after a groom</image:title>
+      <image:caption>A freshly groomed Pomeranian in the lounge at Super Pet Grooming in East Falmouth, MA.</image:caption>
+    </image:image>
+  </url>
+
 </urlset>
